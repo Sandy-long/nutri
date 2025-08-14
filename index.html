@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>减脂必备维生素与矿物质总览表</title>
+  <style>
+    body {
+      font-family: "Helvetica Neue", sans-serif;
+      background: #f9f9f9;
+      padding: 2rem;
+      color: #333;
+      max-width: 1500px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+    table {
+      border-collapse: collapse;
+      font-size: 13px;
+      margin: 1rem auto;
+      max-width: 900px;
+      table-layout: auto;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 0.4rem 0.8rem;
+      text-align: center;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    th {
+      background: #f0f0f0;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background: #fcfcfc;
+    }
+    .category-cell {
+      font-weight: bold;
+      background: #e0e0e0;
+      width: 90px;
+      white-space: normal;
+      word-break: break-word;
+    }
+
+    /* 摄入量等级颜色标识 */
+    .intake-high {
+      color: #2e7d32; /* 绿色，推荐高 */
+      font-weight: bold;
+    }
+    .intake-medium {
+      color: #ef6c00; /* 橙色，适量 */
+      font-weight: bold;
+    }
+    .intake-low {
+      color: #c62828; /* 红色，少量或需谨慎 */
+      font-weight: bold;
+    }
+
+    /* 功能/作用亮点颜色 */
+    .function-highlight {
+      color: #1976d2; /* 蓝色，突出功能 */
+      font-weight: 500;
+    }
+
+    /* 备注样式：现在居中且样式优化 */
+    .notes {
+      max-width: 800px;
+      margin: 2rem auto; /* 改为 margin: auto 居中 */
+      font-size: 12px;
+      color: #555;
+      line-height: 1.4;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 1rem 1.2rem;
+      border-radius: 6px;
+      text-align: center; /* 整体居中 */
+    }
+
+    /* 参考文献样式 */
+    .references {
+      max-width: 900px;
+      margin: 2rem auto 3rem;
+      padding: 1.2rem;
+      line-height: 1.6;
+      font-size: 14px;
+      color: #444;
+    }
+    .references strong {
+      display: block;
+      margin-bottom: 0.8rem;
+      font-size: 1.15rem;
+      color: #222;
+      border-bottom: 2px solid #2e7d32;
+      padding-bottom: 0.3rem;
+    }
+    .references ol {
+      padding-left: 1.2rem;
+      margin: 0;
+    }
+    .references ol li {
+      margin-bottom: 0.7rem;
+      text-align: justify;
+      text-justify: distribute;
+    }
+
+    /* 每日营养摄入建议表格样式 */
+    table.nutrition-intake-table {
+      margin: 1rem auto;
+      max-width: 900px;
+      border-collapse: collapse;
+      font-size: 13px;
+      table-layout: auto;
+    }
+    table.nutrition-intake-table th,
+    table.nutrition-intake-table td {
+      border: 1px solid #ccc;
+      padding: 0.4rem 0.6rem;
+      text-align: center;
+      vertical-align: middle;
+    }
+    table.nutrition-intake-table th {
+      background: #f0f0f0;
+      font-weight: 600;
+      color: #2e7d32;
+    }
+    /* 让推荐食物列可以自动换行，因为加了含量信息 */
+    table.nutrition-intake-table td:nth-child(3) {
+      text-align: left;
+      white-space: normal;
+      word-break: break-word;
+      line-height: 1.3;
+    }
+	 .large-title {
+            font-size: 16px; /* 可以根据需要调整这个数值来改变字体大小 */
+            font-weight: bold;
+        }
+  </style>
+</head>
+<body>
+  <h1>减脂必备维生素与矿物质总览表</h1>
+
+  <!-- 主表格：已移除“备注”列 -->
+  <table>
+    <thead>
+      <tr>
+        <th>分类</th>
+        <th>营养素</th>
+        <th>主要功能（减脂相关）</th>
+        <th>推荐食物</th>
+        <th>每日建议摄入量</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- 维生素类 -->
+      <tr>
+        <td class="category-cell" rowspan="6">维生素</td>
+        <td>维生素B1（硫胺素）</td>
+        <td class="function-highlight">促进糖代谢，帮助能量利用，防止脂肪堆积</td>
+        <td>糙米、瘦肉、豆类、全麦面包</td>
+        <td>1.1–1.2 mg</td>
+      </tr>
+      <tr>
+        <td>维生素B2（核黄素）</td>
+        <td class="function-highlight">参与脂肪与蛋白质代谢，支持能量释放</td>
+        <td>乳制品、鸡蛋、绿叶菜、杏仁</td>
+        <td>1.1–1.3 mg</td>
+      </tr>
+      <tr>
+        <td>维生素B3（烟酸）</td>
+        <td class="function-highlight">支持脂肪代谢与循环，有助于减脂期能量稳定</td>
+        <td>鸡胸肉、鱼类、花生、全谷物</td>
+        <td>14–16 mg</td>
+      </tr>
+      <tr>
+        <td>维生素B6</td>
+        <td class="function-highlight">帮助氨基酸代谢与瘦体重维持，防止减脂掉肌肉</td>
+        <td>鱼类、香蕉、土豆、鸡肉</td>
+        <td>1.3–1.7 mg</td>
+      </tr>
+      <tr>
+        <td>维生素B12</td>
+        <td class="function-highlight">维持能量代谢与红血球健康，避免减脂期贫血乏力</td>
+        <td>动物肝脏、鱼类、蛋、乳制品</td>
+        <td>2.4 μg</td>
+      </tr>
+      <tr>
+        <td>维生素C</td>
+        <td class="function-highlight">抗氧化，促进胶原合成，帮助脂肪代谢及减脂期恢复</td>
+        <td>柑橘类、草莓、奇异果、西兰花</td>
+        <td>75–90 mg</td>
+      </tr>
+
+      <!-- 矿物质类 -->
+      <tr>
+        <td class="category-cell" rowspan="8">矿物质</td>
+        <td>钙</td>
+        <td class="function-highlight">调节脂肪细胞代谢，有助于减少脂肪储存，尤其腹部</td>
+        <td>低脂乳制品、豆腐、小鱼干、绿叶菜</td>
+        <td>800–1000 mg</td>
+      </tr>
+      <tr>
+        <td>镁</td>
+        <td class="function-highlight">参与糖脂代谢、肌肉放松，缺镁易疲劳、食欲不稳</td>
+        <td>坚果、全谷物、深绿叶菜、黑巧克力</td>
+        <td>310–420 mg</td>
+      </tr>
+      <tr>
+        <td>铁</td>
+        <td class="function-highlight">帮助氧气运输，缺铁导致代谢率下降、乏力影响运动</td>
+        <td>红肉、菠菜、豆类、动物肝脏</td>
+        <td>女性18mg/男性8mg</td>
+      </tr>
+      <tr>
+        <td>锌</td>
+        <td class="function-highlight">支持代谢酶功能、免疫与食欲调节</td>
+        <td>牡蛎、红肉、南瓜籽、全谷类</td>
+        <td>8–11 mg</td>
+      </tr>
+      <tr>
+        <td>钾</td>
+        <td class="function-highlight">平衡体内水分，维持肌肉与神经功能，防止减脂水肿</td>
+        <td>香蕉、牛油果、菠菜、甜菜</td>
+        <td>2500–3500 mg</td>
+      </tr>
+      <tr>
+        <td>碘</td>
+        <td class="function-highlight">维持甲状腺功能正常，影响基础代谢率（BMR）</td>
+        <td>海带、紫菜、碘盐、海鲜</td>
+        <td>150 μg</td>
+      </tr>
+      <tr>
+        <td>硒</td>
+        <td class="function-highlight">抗氧化，保护代谢相关细胞，支持甲状腺与免疫</td>
+        <td>巴西坚果、鱼类、鸡蛋、全谷类</td>
+        <td>55 μg</td>
+      </tr>
+      <tr>
+        <td>铬</td>
+        <td class="function-highlight">辅助胰岛素作用，帮助糖代谢，避免脂肪堆积</td>
+        <td>全谷类、肉类、西兰花、酵母</td>
+        <td>30–35 μg</td>
+      </tr>
+
+      <!-- 其它重要营养 -->
+      <tr>
+        <td class="category-cell">其他</td>
+        <td>膳食纤维（虽非微量营养素，但对减脂极其重要）</td>
+        <td class="function-highlight">增加饱腹感，调节肠道健康，减少总体热量摄入</td>
+        <td>燕麦、奇亚籽、豆类、蔬菜</td>
+        <td>25–30 g/日</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 第二个表格：每日营养摄入建议（居中，已删除“作用简述”列，增加食物对应含量） -->
+
+    <table class="nutrition-intake-table">
+   <caption class="large-title">减脂期关键营养素每日摄入建议 & 常见食物参考</caption>
+   <br>
+  <thead>
+   
+    <tr style="background: #f0f0f0;">
+      <th style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">营养素</th>
+      <th style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">推荐摄入量</th>
+      <th style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">推荐食物举例（含大致含量）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="background: #fcfcfc;">
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">维生素B族（综合）</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">复合补充或饮食均衡</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        全谷物（如燕麦约含B1 0.3–0.5mg/100g）<br>
+        瘦肉（如猪肉含B1约0.5–0.8mg/100g）<br>
+        蛋类<br>
+        绿叶菜
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">钙</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">800–1000 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        低脂牛奶（约含钙120mg/100ml）<br>
+        豆腐（石膏豆腐约含130–150mg/100g）<br>
+        小鱼干（如丁香鱼约含钙500–800mg/100g）
+      </td>
+    </tr>
+    <tr style="background: #fcfcfc;">
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">镁</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">310–420 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        杏仁（约含镁270mg/100g）<br>
+        菠菜（约含镁70–80mg/100g）<br>
+        全谷类（如糙米约含镁50–100mg/100g）<br>
+        黑巧克力（约含镁200mg/100g）
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">钾</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">2500–3500 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        香蕉（约含钾350–400mg/根）<br>
+        菠菜（约含钾500–600mg/100g）<br>
+        牛油果（约含钾450–550mg/个）<br>
+        甜菜（约含钾300mg/100g）
+      </td>
+    </tr>
+    <tr style="background: #fcfcfc;">
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">膳食纤维</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">25–30 g</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        燕麦（约含纤维10g/100g）<br>
+        奇亚籽（约含纤维30g/100g）<br>
+        豆类（如黑豆约含纤维8–15g/100g）<br>
+        绿叶蔬菜（约含纤维2–4g/100g）
+     
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 保留：减脂营养要点备注（已居中） -->
+ <div class="notes" style="text-align: left;">
+    <strong>减脂营养要点备注：</strong><br />
+    - 维生素B群（尤其B1/B2/B3/B6/B12）是燃脂代谢的“催化剂”，缺一不可；<br />
+    - 钙与维生素D搭配可帮助减少脂肪细胞储存，尤其对腰腹脂肪更有效；<br />
+    - 镁和钾有助于维持肌肉功能与代谢平衡，防止减脂期疲劳与水肿；<br />
+    - 膳食纤维不仅增加饱腹感，还能调节肠道菌群，间接促进减脂效果；<br />
+    - 微量元素如锌、硒、铬虽需求少，但对代谢调控、抗氧化和胰岛素作用至关重要；<br />
+    - 建议通过天然食物获取上述营养素，必要时可在专业人士指导下使用补充剂。
+  </div>
+
+  <!-- 保留：参考文献 -->
+  <div class="references">
+    <strong>参考文献</strong>
+    <ol>
+      <li>
+        中国营养学会. 中国居民膳食指南（2022）. 人民卫生出版社, 2022.
+      </li>
+      <li>
+        National Academies of Sciences, Engineering, and Medicine. Dietary Reference Intakes for Calcium and Vitamin D, Iron, Magnesium, and Trace Elements. (2010–2021 更新引用).
+      </li>
+      <li>
+        U.S. Department of Agriculture (USDA) & HHS. Dietary Guidelines for Americans, 2020–2025.
+      </li>
+      <li>
+        Bailey RL et al. Micronutrient Inadequacies in the US Population. Nutrients. 2020.
+      </li>
+      <li>
+        中国营养学会. 中国居民膳食营养素参考摄入量 DRIs（2023 征求意见稿）.
+      </li>
+      <li>
+        Gombart AF et al. Micronutrients and Immune Function. Nutrients. 2020.
+      </li>
+    </ol>
+  </div>
+</body>
+</html>
